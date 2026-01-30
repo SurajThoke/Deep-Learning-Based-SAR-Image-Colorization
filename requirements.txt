@@ -1,0 +1,16 @@
+# Core Scientific Libraries
+numpy>=1.26.0
+matplotlib>=3.9.0
+
+# OpenCV with Deep Neural Network support
+opencv-python>=4.10.0.84
+opencv-contrib-python>=4.10.0.84
+
+# For file paths and OS operations (standard lib, but include safety)
+pathlib2>=2.3.7.post1
+
+# Optional: If you’re using Jupyter/Streamlit for visualization
+streamlit>=1.40.0
+
+# (Optional) Pillow for image I/O if not using cv2.imdecode()
+pillow>=10.4.0
